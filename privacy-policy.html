@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkipFlow プライバシーポリシー / Privacy Policy</title>
+  <style>
+    body { margin: 0; background: #f6f6f8; color: #1d1d1f;
+      font: 15px/1.8 system-ui, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    h1 { font-size: 26px; margin: 0 0 4px; }
+    h2 { font-size: 18px; margin: 36px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #ddd; }
+    .date { color: #6b6b70; margin: 0 0 24px; }
+    .box { background: #fff; border: 1px solid #e4e4e8; border-radius: 12px; padding: 16px 20px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 14px; }
+    th, td { text-align: left; vertical-align: top; border: 1px solid #e4e4e8; padding: 8px 10px; }
+    th { background: #f0f0f3; }
+    code { background: #eee; padding: 1px 5px; border-radius: 4px; }
+    .en { margin-top: 56px; }
+    a { color: #c62828; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SkipFlow プライバシーポリシー</h1>
+  <p class="date">最終更新日：2026年12月20日</p>
+
+  <div class="box">
+    <strong>要約：</strong>SkipFlow（以下「本拡張機能」）は、利用者の個人情報を収集・保存・送信しません。
+    設定や統計は、利用者のブラウザ内にだけ保存されます。開発者が利用者のデータを受け取ることはありません。
+  </div>
+
+  <h2>1. 本拡張機能が扱う情報</h2>
+  <table>
+    <tr><th>情報</th><th>保存場所</th><th>目的</th></tr>
+    <tr><td>設定内容（オン／オフ、倍率、キー割り当てなど）</td>
+        <td>ブラウザ内（<code>chrome.storage.sync</code>）</td>
+        <td>設定を保持するため。Chrome の同期をオンにしている場合は、Google アカウント経由で利用者自身の他の端末に同期されます。</td></tr>
+    <tr><td>統計（スキップした回数・短縮時間の推定）</td>
+        <td>ブラウザ内（<code>chrome.storage.local</code>）</td>
+        <td>ポップアップに表示するため</td></tr>
+    <tr><td>好みの再生速度</td>
+        <td>ブラウザ内（<code>chrome.storage.local</code>）</td>
+        <td>次の動画でも同じ速度で再生するため</td></tr>
+  </table>
+  <p>これらの情報は利用者の端末の外へ送信されず、開発者を含む第三者が閲覧することはありません。拡張機能を削除すると、これらの情報も削除されます。</p>
+
+  <h2>2. 動画ページでの動作</h2>
+  <p>本拡張機能は、対応する動画サイトのページ内で、スキップボタンや広告表示の有無、動画の再生速度を確認し、ボタンのクリックや速度の変更を行います。
+  これらの処理はすべて利用者のブラウザ内で行われ、閲覧したページや動画の情報を記録・送信することはありません。</p>
+
+  <h2>3. 外部サービスとの通信（SponsorBlock・任意機能）</h2>
+  <p>本拡張機能には、YouTube 動画内のスポンサー区間などをスキップするための任意機能「SponsorBlock 連携」があります。この機能は<strong>初期状態ではオフ</strong>です。</p>
+  <p>利用者がこの機能をオンにした場合に限り、YouTube 動画を再生する際に、<strong>動画 ID を SHA-256 で変換した値の先頭4文字</strong>を
+  外部サービス SponsorBlock（<code>sponsor.ajay.app</code>）に送信し、スキップ区間のデータを取得します。
+  動画 ID そのものや、利用者を特定できる情報は送信しません。ただし、通信の性質上、SponsorBlock のサーバーには利用者の IP アドレスが伝わります。
+  SponsorBlock での情報の取り扱いは、同サービスのプライバシーポリシーに従います。</p>
+  <p>区間データは SponsorBlock（<a href="https://sponsor.ajay.app/">sponsor.ajay.app</a>）が提供するもので、CC BY-NC-SA 4.0 ライセンスで公開されています。</p>
+
+  <h2>4. 寄付リンク</h2>
+  <p>ポップアップと設定画面に、寄付サービス Ko-fi へのリンクがあります。利用者がリンクをクリックした場合にのみ Ko-fi のページが開きます。
+  Ko-fi での情報の取り扱いは、Ko-fi のプライバシーポリシーに従います。本拡張機能から Ko-fi に情報を送ることはありません。</p>
+
+  <h2>5. 広告・解析ツール</h2>
+  <p>本拡張機能は、広告の表示、アクセス解析、トラッキングを一切行いません。利用者のデータを販売・譲渡することもありません。</p>
+
+  <h2>6. 本ポリシーの変更</h2>
+  <p>本ポリシーを変更する場合は、このページを更新し、最終更新日を改めます。</p>
+
+  <h2>7. お問い合わせ</h2>
+  <p>本ポリシーに関するお問い合わせは、開発者の Ko-fi ページ（<a href="https://ko-fi.com/dalong_dev">ko-fi.com/dalong_dev</a>）からご連絡ください。</p>
+
+  <section class="en">
+    <h1>SkipFlow Privacy Policy</h1>
+    <p class="date">Last updated: December 20, 2026</p>
+    <div class="box">
+      <strong>Summary:</strong> SkipFlow does not collect, store, or transmit any personal information.
+      Settings and statistics are stored only in your browser. The developer never receives your data.
+    </div>
+    <h2>Data stored locally</h2>
+    <p>Your settings (stored with <code>chrome.storage.sync</code>, which Chrome may sync across your own devices through your Google account),
+    usage statistics such as the number of skips and estimated time saved, and your preferred playback speed
+    (stored with <code>chrome.storage.local</code>) never leave your browser. They are deleted when you remove the extension.</p>
+    <h2>How it works on video pages</h2>
+    <p>The extension checks skip buttons, ad indicators, and playback speed on supported video sites and clicks buttons or changes the speed.
+    All of this happens inside your browser. No browsing or viewing history is recorded or sent anywhere.</p>
+    <h2>Optional SponsorBlock integration</h2>
+    <p>This feature is <strong>off by default</strong>. Only if you turn it on, the extension sends the first 4 characters of the SHA-256 hash
+    of the YouTube video ID you are watching to SponsorBlock (<code>sponsor.ajay.app</code>) to retrieve skip segments.
+    The video ID itself and any identifying information are not sent, although SponsorBlock's server can see your IP address.
+    Segment data is provided by SponsorBlock under the CC BY-NC-SA 4.0 license.</p>
+    <h2>Donation link</h2>
+    <p>The popup and settings page include a link to Ko-fi. Ko-fi opens only when you click it, and no data is sent to Ko-fi by the extension.</p>
+    <h2>No ads or analytics</h2>
+    <p>The extension shows no ads and uses no analytics or tracking. Your data is never sold or transferred.</p>
+    <h2>Contact</h2>
+    <p>Please contact the developer via <a href="https://ko-fi.com/dalong_dev">ko-fi.com/dalong_dev</a>.</p>
+  </section>
+</main>
+</body>
+</html>
